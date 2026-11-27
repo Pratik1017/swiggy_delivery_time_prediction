@@ -10,6 +10,7 @@ from api.schemas import (
     DeliveryPredictionResponse,
 )
 
+# To Run this project use --> uvicorn main:app --reload
 app = FastAPI(
     title="Swiggy Delivery Time Prediction API",
     description="Predict food delivery time using Machine Learning.",
